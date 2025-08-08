@@ -128,5 +128,29 @@
         "yaml.schemas": {
                 "${workspaceFolder}/validation/module_schema.yaml": "${workspaceFolder}/src/modules/*/module.yaml"
         },
-        "ros.distro": "humble"
+        "ros.distro": "humble",
+        "python.autoComplete.extraPaths": [
+                "/home/hakkam/ros_px4_support/install/ros_ign_interfaces/local/lib/python3.10/dist-packages",
+                "/home/hakkam/ros_px4_support/install/ros_gz_interfaces/local/lib/python3.10/dist-packages",
+                "/home/hakkam/ros_px4_support/install/px4_ros_com/local/lib/python3.10/dist-packages",
+                "/home/hakkam/ros_px4_support/install/px4_msgs/local/lib/python3.10/dist-packages",
+                "/home/hakkam/slam_ws/install/slam_visualizer/lib/python3.10/site-packages",
+                "/home/hakkam/slam_ws/install/mapless_planner/lib/python3.10/site-packages",
+                "/home/hakkam/slam_ws/src/slam_visualizer/install/slam_visualizer/lib/python3.10/site-packages",
+                "/home/hakkam/ws_2/install/slam_visualizer/lib/python3.10/site-packages",
+                "/opt/ros/humble/lib/python3.10/site-packages",
+                "/opt/ros/humble/local/lib/python3.10/dist-packages"
+        ],
+        "python.analysis.extraPaths": [
+                "/home/hakkam/ros_px4_support/install/ros_ign_interfaces/local/lib/python3.10/dist-packages",
+                "/home/hakkam/ros_px4_support/install/ros_gz_interfaces/local/lib/python3.10/dist-packages",
+                "/home/hakkam/ros_px4_support/install/px4_ros_com/local/lib/python3.10/dist-packages",
+                "/home/hakkam/ros_px4_support/install/px4_msgs/local/lib/python3.10/dist-packages",
+                "/home/hakkam/slam_ws/install/slam_visualizer/lib/python3.10/site-packages",
+                "/home/hakkam/slam_ws/install/mapless_planner/lib/python3.10/site-packages",
+                "/home/hakkam/slam_ws/src/slam_visualizer/install/slam_visualizer/lib/python3.10/site-packages",
+                "/home/hakkam/ws_2/install/slam_visualizer/lib/python3.10/site-packages",
+                "/opt/ros/humble/lib/python3.10/site-packages",
+                "/opt/ros/humble/local/lib/python3.10/dist-packages"
+        ]
 }

@@ -4,7 +4,6 @@
 #
 #####
 publications:
-
   - topic: /fmu/out/register_ext_component_reply
     type: px4_msgs::msg::RegisterExtComponentReply
 
@@ -29,8 +28,8 @@ publications:
   - topic: /fmu/out/failsafe_flags
     type: px4_msgs::msg::FailsafeFlags
 
-  - topic: /fmu/out/manual_control_setpoint
-    type: px4_msgs::msg::ManualControlSetpoint
+  - topic: /fmu/out/manual_control_switches
+    type: px4_msgs::msg::ManualControlSwitches
 
   - topic: /fmu/out/message_format_response
     type: px4_msgs::msg::MessageFormatResponse
@@ -58,6 +57,9 @@ publications:
 
   - topic: /fmu/out/vehicle_global_position
     type: px4_msgs::msg::VehicleGlobalPosition
+
+  - topic: /fmu/out/tecs_status
+    type: px4_msgs::msg::TecsStatus
 
   - topic: /fmu/out/vehicle_gps_position
     type: px4_msgs::msg::SensorGps
